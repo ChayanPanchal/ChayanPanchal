@@ -24,11 +24,11 @@
 ## 🛠️ Languages & Technologies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,nodejs,flask,fastapi" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css " />
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,mysql,mongodb,firebase,postman" />
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,mysql,mongodb" />
 </p>
 
 ---
