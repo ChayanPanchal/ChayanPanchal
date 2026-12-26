@@ -97,6 +97,13 @@ application management, file management and automation.
 
 [![View Repository](https://img.shields.io/badge/View_Project-Dante_AI-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChayanPanchal/Dante-Windows-AI-Operator)
 
+### 🧰 SOC Toolkit
+
+A Python-based toolkit, built on the open-source tool Sooty, that helps
+SOC analysts automate phishing analysis, reputation checks and other routine tasks.
+
+[![View Repository](https://img.shields.io/badge/View_Project-SOC_Toolkit-00C853?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ChayanPanchal/SOC-Toolkit)
+
 ---
 
 ## 📈 GitHub Statistics
